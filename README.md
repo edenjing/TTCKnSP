@@ -9,7 +9,7 @@
 
 3. Run main.cpp to watch the test result.
 
-A test dataset is stored in the folder <ins>~/cmake-build-debug/data/</ins>:
+A test dataset is stored in the folder <ins>~/cmake-build-debug/data/</ins>
 1. portocoords.txt and portoroad.txt provide road network information;
 
 2. portosp_gt.txt is a concatenated ground truth speed profile;
