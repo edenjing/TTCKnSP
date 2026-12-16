@@ -18,7 +18,7 @@ A test dataset is stored in the folder <ins>~/cmake-build-debug/data/</ins>
 
 4. portosp1-7.txt are concatenated speed profile obtained by multiple times of prediction. 
 
-### The running results show the following information.
+### The running results show the following information:
 1. The preparation process of top-k<sup>n</sup> paths within layers;
 
 2. The final path concatenation for all queries under the region-based speed profile update;
